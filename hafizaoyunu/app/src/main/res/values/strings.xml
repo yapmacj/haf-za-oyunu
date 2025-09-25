@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">Hafıza Oyunu</string>
+    <string name="app_logo">Uygulama Logosu</string>
+    <string name="welcome_message">Hafıza Oyununa Hoş Geldiniz!</string>
+    <string name="enter_name_prompt">Oynamaya başlamak için isminizi girin</string>
+    <string name="name_hint">İsminizi yazın</string>
+    <string name="start_game">Oyunu Başlat</string>
+    <string name="app_version">v1.0</string>
+    
+    <!-- Difficulty Selection -->
+    <string name="select_difficulty">Zorluk Seviyesi Seçin</string>
+    <string name="player_welcome">Hoş geldin, %s!</string>
+    <string name="difficulty_selection_prompt">Lütfen bir zorluk seviyesi seçin</string>
+    <string name="easy_level">🟢 Kolay (2x2) - 5 Hamle</string>
+    <string name="medium_level">🟡 Orta (4x4) - 20 Hamle</string>
+    <string name="hard_level">🔴 Zor (5x6) - 50 Hamle</string>
+    
+    <!-- Game Strings -->
+    <string name="game_welcome">Hoş geldin, %s</string>
+    <string name="moves_left">Kalan Hamle: %d</string>
+    <string name="congratulations">Tebrikler!</string>
+    <string name="game_over">Üzgünüm, kaybettiniz 😔</string>
+    <string name="play_again">Tekrar Oyna</string>
+    <string name="back_to_menu">Ana Menü</string>
+    
+    <!-- Result Screen -->
+    <string name="result_icon">Sonuç İkonu</string>
+    <string name="result_description">Harika bir oyun oynadınız!</string>
+    
+    <!-- Difficulty Levels -->
+    <string name="easy">Kolay</string>
+    <string name="medium">Orta</string>
+    <string name="hard">Zor</string>
+    <string name="expert">Uzman</string>
+    
+    <!-- Theme Selection -->
+    <string name="theme_selection">Tema Seçimi</string>
+    <string name="pink_theme">Pembe</string>
+    <string name="blue_theme">Mavi</string>
+    <string name="green_theme">Yeşil</string>
+    <string name="purple_theme">Mor</string>
+    <string name="orange_theme">Turuncu</string>
+</resources>
